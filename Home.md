@@ -9,7 +9,7 @@ Welcome to the cosmos-css wiki!
 - Pagination
 
 ## JS Modules
-- Ajax-loading
+- [Ajax-loading](https://github.com/archco/cosmos-css/wiki/js-modules-ajax-loading)
 - Dropdown
 - Message
 - Nav
