@@ -9,8 +9,8 @@ Welcome to the cosmos-css wiki!
 - Pagination
 
 ## JS Modules
-- [Ajax-loading](https://github.com/archco/cosmos-css/wiki/js-modules-ajax-loading)
-- Dropdown
-- Message
+- [Ajax-loading](https://github.com/archco/cosmos-css/wiki/ajax-loading)
+- [Dropdown](https://github.com/archco/cosmos-css/wiki/dropdown)
+- [Message](https://github.com/archco/cosmos-css/wiki/message)
 - Nav
-- [Parallax](https://github.com/archco/cosmos-css/wiki/js-modules-paralllax)
+- [Parallax](https://github.com/archco/cosmos-css/wiki/parallax)
