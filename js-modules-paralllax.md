@@ -1,5 +1,3 @@
-#Parallax
-
 ##Summary
 [link](https://github.com/archco/cosmos-css/issues/5)
 
