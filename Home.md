@@ -1,13 +1,5 @@
 Welcome to the cosmos-css wiki!
 
-##Sources
-- sass
-  + components
-  + custom
-- js
-  + cosmos_modules
-  + custom_modules
-
 ##Sass Components
 - Button
 - Card
@@ -21,4 +13,4 @@ Welcome to the cosmos-css wiki!
 - Dropdown
 - Message
 - Nav
-- Parallax
+- [Parallax](https://github.com/archco/cosmos-css/wiki/js-modules-paralllax)
