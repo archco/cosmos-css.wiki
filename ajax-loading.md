@@ -1,5 +1,5 @@
 ##Summary
-
+js-modules > ajax-loading
 
 ##Usage
 ```
