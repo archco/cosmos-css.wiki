@@ -1,5 +1,5 @@
 ##Summary
-js-modules > ajax-loading
+js > cosmos-modules > ajax-loading
 
 ##Usage
 ```
