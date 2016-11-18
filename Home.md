@@ -4,9 +4,9 @@ Welcome to the cosmos-css wiki!
 - [Button](https://github.com/archco/cosmos-css/wiki/button)
 - Card
 - [Grid](https://github.com/archco/cosmos-css/wiki/grid)
-- helper
-- Form
-- Pagination
+- [helper](https://github.com/archco/cosmos-css/wiki/helper)
+- [Form](https://github.com/archco/cosmos-css/wiki/form)
+- [Pagination](https://github.com/archco/cosmos-css/wiki/pagination)
 
 ## JS Modules
 - [Ajax-loading](https://github.com/archco/cosmos-css/wiki/ajax-loading)
