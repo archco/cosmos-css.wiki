@@ -1,5 +1,5 @@
 ##Summary
-js-modules > dropdown
+js > cosmos-modules > dropdown
 
 ##Usage
 ```
