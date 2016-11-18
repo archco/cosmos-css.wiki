@@ -1,5 +1,5 @@
 ##Summary
-js-modules > parallax
+js > cosmos-modules > parallax
 
 ##Usage
 ```
