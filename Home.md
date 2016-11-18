@@ -1,9 +1,9 @@
 Welcome to the cosmos-css wiki!
 
 ##Sass Components
-- Button
+- [Button](https://github.com/archco/cosmos-css/wiki/button)
 - Card
-- Grid
+- [Grid](https://github.com/archco/cosmos-css/wiki/grid)
 - helper
 - Form
 - Pagination
