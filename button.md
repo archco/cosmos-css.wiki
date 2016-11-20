@@ -1,8 +1,9 @@
 ##Summary
 sass > components > button
 
-###Usable Keywords
-`info` `success` `warning` `danger`
+###Option Keywords
+- style: `info` `success` `warning` `danger`
+- disabled: `disabled`
 
 ##Usage
 ###btn
@@ -14,4 +15,8 @@ sass > components > button
 ```
   <button class="btn-flat success">Success</button>
   <a class="btn-flat warning" href="#">link button</a>
+```
+###disabled
+```
+  <button class="btn" disabled>Button</button>
 ```
