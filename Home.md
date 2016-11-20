@@ -2,7 +2,7 @@ Welcome to the cosmos-css wiki!
 
 ##Sass Components
 - [Button](https://github.com/archco/cosmos-css/wiki/button)
-- Card
+- [Card](https://github.com/archco/cosmos-css/wiki/card)
 - [Grid](https://github.com/archco/cosmos-css/wiki/grid)
 - [helper](https://github.com/archco/cosmos-css/wiki/helper)
 - [Form](https://github.com/archco/cosmos-css/wiki/form)
