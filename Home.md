@@ -14,3 +14,4 @@ Welcome to the cosmos-css wiki!
 - [Message](https://github.com/archco/cosmos-css/wiki/message)
 - [Nav](https://github.com/archco/cosmos-css/wiki/nav)
 - [Parallax](https://github.com/archco/cosmos-css/wiki/parallax)
+- [Scroll-to](https://github.com/archco/cosmos-css/wiki/scroll-to)
