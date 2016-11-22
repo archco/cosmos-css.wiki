@@ -6,6 +6,7 @@ sass > components > card
 - direction: `horizontal` (default: vertical)
 - display: `inline` (default: block)
 - hover: `hoverable`
+- contents: `card-image` `card-title` `card-content`
 
 ##Usage
 ###Vertical Card (default)
@@ -13,6 +14,7 @@ sass > components > card
 <div class="card">
   <div class="card-image">
     <img src="card-image.jpg">
+    <h3 class="card-title">Title</h3>
   </div>
   <div class="card-content">
     <span>Card content</span>
