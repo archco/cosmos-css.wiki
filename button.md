@@ -16,6 +16,12 @@ sass > components > button
   <button class="btn-flat success">Success</button>
   <a class="btn-flat warning" href="#">link button</a>
 ```
+###btn-icon
+```
+  <button class="btn-icon warning">
+    <i class="fa fa-exclamation" aria-hidden="true"></i>
+  </button>
+```
 ###disabled
 ```
   <button class="btn" disabled>Button</button>
