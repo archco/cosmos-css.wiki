@@ -7,6 +7,7 @@ Welcome to the cosmos-css wiki!
 - [helper](https://github.com/archco/cosmos-css/wiki/helper)
 - [Form](https://github.com/archco/cosmos-css/wiki/form)
 - [Pagination](https://github.com/archco/cosmos-css/wiki/pagination)
+- [Scaffolding](https://github.com/archco/cosmos-css/wiki/scaffolding)
 
 ## JS Modules
 - [Ajax-loading](https://github.com/archco/cosmos-css/wiki/ajax-loading)
