@@ -2,7 +2,8 @@
 sass > components > button
 
 ###Option Keywords
-- style: `info` `success` `warning` `danger` `primary` `secondary`
+- color: `info` `success` `warning` `danger` `primary` `secondary`
+- style: `full-width`
 - disabled: `disabled`
 
 ##Usage
