@@ -2,7 +2,7 @@
 sass > components > button
 
 ###Option Keywords
-- style: `info` `success` `warning` `danger`
+- style: `info` `success` `warning` `danger` `primary` `secondary`
 - disabled: `disabled`
 
 ##Usage
