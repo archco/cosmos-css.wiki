@@ -25,8 +25,8 @@ js > cosmos-modules > dropdown
 </div>
 ```
 ### Content Align
-- Center (default)
-- Left
+- ~~Center (default)~~ [read issue](https://github.com/archco/cosmos-css/issues/63)
+- Left (default)
   ```
     <ul class="dropdown-content" data-align="left">
   ```
