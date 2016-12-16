@@ -13,6 +13,7 @@ Welcome to the cosmos-css wiki!
 - [Ajax-loading](https://github.com/archco/cosmos-css/wiki/ajax-loading)
 - [Dropdown](https://github.com/archco/cosmos-css/wiki/dropdown)
 - [Message](https://github.com/archco/cosmos-css/wiki/message)
+- [Modal](https://github.com/archco/cosmos-css/wiki/modal)
 - [Nav](https://github.com/archco/cosmos-css/wiki/nav)
 - [Parallax](https://github.com/archco/cosmos-css/wiki/parallax)
 - [Scroll-to](https://github.com/archco/cosmos-css/wiki/scroll-to)
