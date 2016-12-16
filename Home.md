@@ -1,19 +1,8 @@
 Welcome to the cosmos-css wiki!
 
-##Sass Components
-- [Button](https://github.com/archco/cosmos-css/wiki/button)
-- [Card](https://github.com/archco/cosmos-css/wiki/card)
-- [Grid](https://github.com/archco/cosmos-css/wiki/grid)
-- [helper](https://github.com/archco/cosmos-css/wiki/helper)
-- [Form](https://github.com/archco/cosmos-css/wiki/form)
-- [Pagination](https://github.com/archco/cosmos-css/wiki/pagination)
-- [Scaffolding](https://github.com/archco/cosmos-css/wiki/scaffolding)
+## Read me
+- [README.md](https://github.com/archco/cosmos-css/blob/master/README.md)
 
-## JS Modules
-- [Ajax-loading](https://github.com/archco/cosmos-css/wiki/ajax-loading)
-- [Dropdown](https://github.com/archco/cosmos-css/wiki/dropdown)
-- [Message](https://github.com/archco/cosmos-css/wiki/message)
-- [Modal](https://github.com/archco/cosmos-css/wiki/modal)
-- [Nav](https://github.com/archco/cosmos-css/wiki/nav)
-- [Parallax](https://github.com/archco/cosmos-css/wiki/parallax)
-- [Scroll-to](https://github.com/archco/cosmos-css/wiki/scroll-to)
+## Log
+- [v0.4.0](https://github.com/archco/cosmos-css/releases/tag/v0.4.0)
+  - Add new module [Modal](https://github.com/archco/cosmos-css/wiki/modal)
