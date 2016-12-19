@@ -4,7 +4,7 @@ javascript color utilities.
 
 ## functions
 ### Color.hexToRgb()
-Hex color convert to rgb array.
+Hex color convert to RGB array.
 - Syntax
 ```
   Color.hexToRgb(hex);
@@ -15,7 +15,7 @@ Hex color convert to rgb array.
   - **array** (e.g. [255, 255, 255]) or **null**
 
 ### Color.rgbToHex()
-rgb values convert to hex color string.
+RGB values convert to hex color string.
 - Syntax
 ```
   Color.rgbToHex(red, green, blue);
@@ -27,4 +27,14 @@ rgb values convert to hex color string.
 - Return
   - **string** (e.g. "#FFFFFF")
 
+### Color.lightness()
+get RGB color's lightness value.
+- Syntax
+```
+  Color.lightness(color);
+```
+- Parameter
+  - color: **string** (e.g. "#F00") or **array** (e.g. [255,0,0])
+- Return
+  - **number** (0 ~ 255)
 
