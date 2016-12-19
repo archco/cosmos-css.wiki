@@ -29,6 +29,10 @@ RGB values convert to hex color string.
 
 ### Color.lightness()
 get RGB color's lightness value.
+> Reference links  
+https://www.w3.org/TR/AERT#color-contrast  
+https://en.wikipedia.org/wiki/HSL_and_HSV#Lightness
+
 - Syntax
 ```
   Color.lightness(color);
