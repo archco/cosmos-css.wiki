@@ -20,3 +20,14 @@ Util.eventOnSelector(selector, type, listener[, useCapture]);
 - Return
   - If no exists selected elements: **null**
   - else if call addEventLister() was successfully: **number** (number of effected elements)
+
+### Util.findAncestor()
+- Syntax
+```
+Util.findAncestor(element, selector);
+```
+- Parameters
+  - element: Element, current element.
+  - selector: string, selector string.
+- Return
+  - element
