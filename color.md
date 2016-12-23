@@ -1,8 +1,9 @@
 ## Summary
-js > lib > color  
+> [js/lib/cosmos.js](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/lib/color.js)
+
 javascript color utilities.
 
-## functions
+## Static Methods
 ### Color.hexToRgb()
 Hex color convert to RGB array.
 - Syntax
@@ -41,4 +42,18 @@ https://en.wikipedia.org/wiki/HSL_and_HSV#Lightness
   - color: **string** (e.g. "#F00") or **array** (e.g. [255,0,0])
 - Return
   - **number** (0 ~ 255)
+
+### Color.contrast()
+return contrast color
+
+* Syntax
+```
+  Color.contrast(color[, dark, light]);
+```
+* Parameters
+  * color: **string** (e.g. "#F00") or **array** (e.g. [255,0,0])
+  * dark: (optional)**string**, default of dark color (default value: '#000000')
+  * light: (optional)**string**, default of light color (default value: '#FFFFFF')
+* Return
+  * **string** dark or light value
 
