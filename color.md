@@ -45,6 +45,8 @@ https://en.wikipedia.org/wiki/HSL_and_HSV#Lightness
 
 ### Color.contrast()
 return contrast color
+> If use contrast method in scss, use function `contrast-color($color, $dark, $light)`
+[source](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/lib/_functions.scss#L7)
 
 * Syntax
 ```
@@ -56,4 +58,7 @@ return contrast color
   * light: (optional)**string**, default of light color (default value: '#FFFFFF')
 * Return
   * **string** dark or light value
+
+
+
 
