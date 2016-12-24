@@ -12,3 +12,8 @@ $color-set: (
   "danger": $danger-color,
 );
 ```
+
+## Components of uses this color-set
+* [Button](https://github.com/archco/cosmos-css/wiki/button)
+* [Helper](https://github.com/archco/cosmos-css/wiki/helper#color)
+* [Message](https://github.com/archco/cosmos-css/wiki/message)
