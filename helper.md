@@ -34,6 +34,8 @@
 ```
 
 ### Color
+> This uses [color-set](https://github.com/archco/cosmos-css/wiki/color-set)
+
 ```html
   <!-- text color -->
   <p class="color-primary">...</p>
