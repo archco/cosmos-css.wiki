@@ -1,29 +1,29 @@
 ##Summary
-sass > components > button
+> [sass/components/button](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_button.scss)
 
 ###Option Keywords
 - color: `info` `success` `warning` `danger` `primary` `secondary`
 - style: `full-width`
 - disabled: `disabled`
 
-##Usage
-###btn
-```
+## Usage
+### btn
+```html
   <button class="btn danger">Danger</button>
   <a class="btn info" href="#">link button</a>
 ```
-###btn-flat
-```
+### btn-flat
+```html
   <button class="btn-flat success">Success</button>
   <a class="btn-flat warning" href="#">link button</a>
 ```
-###btn-icon
-```
+### btn-icon
+```html
   <button class="btn-icon warning">
     <i class="fa fa-exclamation" aria-hidden="true"></i>
   </button>
 ```
-###disabled
-```
+### disabled
+```html
   <button class="btn" disabled>Button</button>
 ```
