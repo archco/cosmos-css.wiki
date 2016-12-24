@@ -27,3 +27,13 @@
 ```html
   <button class="btn" disabled>Button</button>
 ```
+
+## Notes
+### Button text color
+> [issue #70](https://github.com/archco/cosmos-css/issues/70)  
+[variable.scss](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/_variable.scss#L103)
+
+```sass
+// If this set false, button color will be background color based contrast color.
+$button-color-is-enable: false; 
+```
