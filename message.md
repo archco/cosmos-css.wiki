@@ -2,7 +2,8 @@
 > [sass/components/message](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_message.scss)  
 [js/modules/message](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/message.js)
 
-Available color keywords
+Available color keywords ([color-set](https://github.com/archco/cosmos-css/wiki/color-set))
+
 * primary
 * secondary
 * info
