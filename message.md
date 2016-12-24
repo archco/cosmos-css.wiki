@@ -1,22 +1,30 @@
-##Summary
-js > cosmos-modules > message
-###Usable Colors
-- info
-- success
-- warning
-- error
+## Summary
+> [sass/components/message](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_message.scss)  
+[js/modules/message](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/message.js)
 
-##Usage
-###html
-```
+Available color keywords
+* primary
+* secondary
+* info
+* success
+* warning
+* danger
+
+## Usage
+### HTML
+```html
 <div class="message-box success">
   <span>This is message box.</span>
   <button class="btn-close-message"><i class="fa fa-times" aria-hidden="true"></i></button>
 </div>
 ```
-###script
-`<div id="message-container"></div>`
+### Use Script
+in html
+```html
+  <div id="message-container"></div>
 ```
+in script
+```javascript
 <script>
   showMessage('Error message', 'error');
 </script>
