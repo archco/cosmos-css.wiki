@@ -1,6 +1,7 @@
 ### Sass Components
 - [Button](https://github.com/archco/cosmos-css/wiki/button)
 - [Card](https://github.com/archco/cosmos-css/wiki/card)
+- [Color-set](https://github.com/archco/cosmos-css/wiki/color-set)
 - [Grid](https://github.com/archco/cosmos-css/wiki/grid)
 - [helper](https://github.com/archco/cosmos-css/wiki/helper)
 - [Form](https://github.com/archco/cosmos-css/wiki/form)
