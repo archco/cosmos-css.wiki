@@ -2,7 +2,7 @@
 > [sass/components/message](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_message.scss)  
 [js/modules/message](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/message.js)
 
-Available color keywords ([color-set](https://github.com/archco/cosmos-css/wiki/color-set))
+Available color keywords (based by [color-set](https://github.com/archco/cosmos-css/wiki/color-set))
 
 * primary
 * secondary
@@ -10,6 +10,7 @@ Available color keywords ([color-set](https://github.com/archco/cosmos-css/wiki/
 * success
 * warning
 * danger
+* error (it's same as "danger")
 
 ## Usage
 ### HTML
