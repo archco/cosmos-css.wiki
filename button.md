@@ -34,6 +34,6 @@
 [variable.scss](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/_variable.scss#L103)
 
 ```sass
-// If this set false, button color will be background color based contrast color.
+// If this set false, button color will be contrast color based by background color.
 $button-color-is-enable: false; 
 ```
