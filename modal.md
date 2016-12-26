@@ -1,9 +1,10 @@
 ## Summary
-js > modules > modal
+> [js/modules/modal](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/modal.js)  
+[sass/components/modal](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_modal.scss)
 
 ## Usage
 ### on HTML
-```
+```html
 <!-- modal trigger button -->
 <button class="btn" data-toggle="modal" data-target="#modal1">Open Modal</button>
 
@@ -16,7 +17,7 @@ js > modules > modal
 </div>
 ```
 ### on JS
-```
+```javascript
 <script>
   Modal.dialog("Hello, World!");
 </script>
