@@ -7,7 +7,7 @@ javascript color utilities.
 ### Color.hexToRgb()
 Hex color convert to RGB array.
 - Syntax
-```
+```javascript
   Color.hexToRgb(hex);
 ```
 - Parameter
@@ -18,7 +18,7 @@ Hex color convert to RGB array.
 ### Color.rgbToHex()
 RGB values convert to hex color string.
 - Syntax
-```
+```javascript
   Color.rgbToHex(red, green, blue);
 ```
 - Parameters
@@ -35,7 +35,7 @@ https://www.w3.org/TR/AERT#color-contrast
 https://en.wikipedia.org/wiki/HSL_and_HSV#Lightness
 
 - Syntax
-```
+```javascript
   Color.lightness(color);
 ```
 - Parameter
@@ -45,11 +45,11 @@ https://en.wikipedia.org/wiki/HSL_and_HSV#Lightness
 
 ### Color.contrast()
 return contrast color
-> If use contrast method in scss, use function `contrast-color($color, $dark, $light)`
-[source](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/lib/_functions.scss#L7)
+> If use contrast method in scss, use function `getContrast($color, $dark, $light)`
+[source](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_color-set.scss#L36)
 
 * Syntax
-```
+```javascript
   Color.contrast(color[, dark, light]);
 ```
 * Parameters
