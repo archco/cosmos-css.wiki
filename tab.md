@@ -35,3 +35,16 @@
 var tab = new Tab();
 tab.setDefault(0,0); // param1: linkIndex, param2: tabIndex
 ```
+
+### Tab Tip Color
+> based by [color-set](https://github.com/archco/cosmos-css/wiki/color-set)
+
+Available color keywords: primary, secondary, info, success, warning, danger
+
+```html
+<ul class="tab">
+  <li><a href="#tab1" class="tab-link primary active">tab1</a></li>
+  <li><a href="#tab2" class="tab-link warning">tab1</a></li>
+  ...
+</ul>
+```
