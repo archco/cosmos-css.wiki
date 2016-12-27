@@ -17,5 +17,6 @@ $color-set: (
 
 ## Components of uses this color-set
 * [Button](https://github.com/archco/cosmos-css/wiki/button)
-* [Helper](https://github.com/archco/cosmos-css/wiki/helper#color)
-* [Message](https://github.com/archco/cosmos-css/wiki/message)
+* [Helper](https://github.com/archco/cosmos-css/wiki/helper#color) : color of text and background
+* [Message](https://github.com/archco/cosmos-css/wiki/message) : color of message box
+* [Tab](https://github.com/archco/cosmos-css/wiki/tab#tab-tip-color) : tab tip color
