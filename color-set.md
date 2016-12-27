@@ -2,7 +2,7 @@
 > [sass/components/color-set](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_color-set.scss)
 
 ## Color-set
-Available color keywords: primary, secondary, info, success, warning, danger
+Available color keywords: `primary` `secondary` `info` `success` `warning` `danger`
 
 ```sass
 $color-set: (
