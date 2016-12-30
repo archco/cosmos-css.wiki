@@ -2,7 +2,7 @@
 > [sass/components/button](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_button.scss)
 
 ###Option Keywords
-- [color-set](https://github.com/archco/cosmos-css/wiki/color-set): `info` `success` `warning` `danger` `primary` `secondary`
+- [color-set](https://github.com/archco/cosmos-css/wiki/color-set): primary, secondary, info, success, warning, danger, error
 - style: `full-width`
 - disabled: `disabled`
 
