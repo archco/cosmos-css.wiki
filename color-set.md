@@ -12,7 +12,7 @@ $color-set: (
   "success": $success-color,
   "warning": $warning-color,
   "danger": $danger-color,
-  "error": $danger-color,
+  "error": $danger-color, // This is same as 'danger'.
 );
 ```
 
