@@ -21,6 +21,38 @@ The default link causes an underline when hovering. Do one of the following to w
   }
   ```
 
+### Table
+#### Basic and Center position
+```html
+<table class="center">
+  <thead>...</thead>
+  <tbody>...</tbody>
+</table>
+```
+#### Bordered
+```html
+  <table class="bordered">...</table>
+```
+#### Striped
+```html
+  <table class="striped">...</table>
+```
+#### Hover
+```html
+  <table class="hover">...</table>
+```
+#### Responsive
+* triggered by classname
+```html
+  <table class="responsive">...</table>
+```
+* wrapper around
+```html
+<div class="table-responsive-wrapper">
+  <table>...</table>
+</div>
+```
+
 ## Scaffolding Tags with Optional Class
 ### `.pad`
 * article with `.pad`
