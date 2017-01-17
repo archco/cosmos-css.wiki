@@ -7,6 +7,7 @@
 - [Form](https://github.com/archco/cosmos-css/wiki/form)
 - [Pagination](https://github.com/archco/cosmos-css/wiki/pagination)
 - [Scaffolding](https://github.com/archco/cosmos-css/wiki/scaffolding)
+- [Tooltip](https://github.com/archco/cosmos-css/wiki/tooltip)
 
 ### JS Modules
 - [Ajax-loading](https://github.com/archco/cosmos-css/wiki/ajax-loading)
