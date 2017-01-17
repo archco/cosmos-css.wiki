@@ -1,0 +1,38 @@
+## Summary
+> [js/modules/collapse](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/collapse.js)
+
+## Usage
+### Collapse
+* html structure
+```html
+<div class="collapse-toggle" data-target="#panel1">Panel One</div>
+<div class="collapse-panel" id="panel1">
+  <p>...</p>
+</div>
+```
+* Preselected
+```html
+<div class="collapse-toggle active" data-target="#panel1">...</div>
+```
+### Accordion
+* html structure
+```html
+<ul class="accordion">
+  <li>
+    <div class="accordion-head">List item 1</div>
+    <div class="accordion-body">
+      <p>...</p>
+    </div>
+  </li>
+  <li>
+    <div class="accordion-head">List item 1</div>
+    <div class="accordion-body">
+      <p>...</p>
+    </div>
+  </li>
+</ul>
+```
+* Preselected
+```html
+  <div class="accordion-head active">...</div>
+```
