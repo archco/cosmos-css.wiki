@@ -10,6 +10,7 @@
 
 ### JS Modules
 - [Ajax-loading](https://github.com/archco/cosmos-css/wiki/ajax-loading)
+- [Collapse](https://github.com/archco/cosmos-css/wiki/collapse)
 - [Dropdown](https://github.com/archco/cosmos-css/wiki/dropdown)
 - [Message](https://github.com/archco/cosmos-css/wiki/message)
 - [Modal](https://github.com/archco/cosmos-css/wiki/modal)
