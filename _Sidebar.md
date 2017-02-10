@@ -18,6 +18,7 @@
 - [Nav](https://github.com/archco/cosmos-css/wiki/nav)
 - [Parallax](https://github.com/archco/cosmos-css/wiki/parallax)
 - [Scroll-to](https://github.com/archco/cosmos-css/wiki/scroll-to)
+- [SimpleCRUD](https://github.com/archco/cosmos-css/wiki/simple-crud)
 - [Tab](https://github.com/archco/cosmos-css/wiki/tab)
 
 ### JS Libraries
