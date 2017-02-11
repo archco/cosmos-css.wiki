@@ -17,6 +17,7 @@ $color-set: (
 ```
 
 ## Components of uses this color-set
+* [Badge](https://github.com/archco/cosmos-css/wiki/badge)
 * [Button](https://github.com/archco/cosmos-css/wiki/button)
 * [Helper](https://github.com/archco/cosmos-css/wiki/helper#color) : color of text and background
 * [Message](https://github.com/archco/cosmos-css/wiki/message) : color of message box
