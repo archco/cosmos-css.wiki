@@ -7,6 +7,8 @@
 <h1>Heading <span class="badge">New</span></h1>
 ```
 ### Badge with Color-set
+> [Color-set](https://github.com/archco/cosmos-css/wiki/color-set)
+
 Available color keywords: primary, secondary, info, success, warning, danger, error
 ```html
 <p>text and badge <span class="badge primary">Primary</span></p>
