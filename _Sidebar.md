@@ -1,4 +1,5 @@
 ### Sass Components
+- [Badge](https://github.com/archco/cosmos-css/wiki/badge)
 - [Button](https://github.com/archco/cosmos-css/wiki/button)
 - [Card](https://github.com/archco/cosmos-css/wiki/card)
 - [Color-set](https://github.com/archco/cosmos-css/wiki/color-set)
