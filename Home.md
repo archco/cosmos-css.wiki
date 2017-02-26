@@ -4,6 +4,7 @@ Welcome to the cosmos-css wiki!
 * [README.md](https://github.com/archco/cosmos-css/blob/master/README.md)
 
 ## Log
+* [v0.8.3](https://github.com/archco/cosmos-css/releases/tag/v0.8.3)
 * [v0.8.0](https://github.com/archco/cosmos-css/releases/tag/v0.8.0)
 * [v0.7.0](https://github.com/archco/cosmos-css/releases/tag/v0.7.0)
   * New Component [Badge](https://github.com/archco/cosmos-css/wiki/badge)
