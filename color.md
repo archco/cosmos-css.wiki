@@ -1,5 +1,5 @@
 ## Summary
-> [js/lib/cosmos.js](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/lib/color.js)
+> [js/lib/color.js](https://github.com/archco/cosmos-css/blob/master/src/js/lib/color.js)
 
 javascript color utilities.
 
