@@ -24,27 +24,27 @@ The default link causes an underline when hovering. Do one of the following to w
 ### Table
 #### Basic and Center position
 ```html
-<table class="center">
+<table class="table center">
   <thead>...</thead>
   <tbody>...</tbody>
 </table>
 ```
 #### Bordered
 ```html
-  <table class="bordered">...</table>
+  <table class="table bordered">...</table>
 ```
 #### Striped
 ```html
-  <table class="striped">...</table>
+  <table class="table striped">...</table>
 ```
 #### Hover
 ```html
-  <table class="hover">...</table>
+  <table class="table hover">...</table>
 ```
 #### Responsive
 * triggered by classname
 ```html
-  <table class="responsive">...</table>
+  <table class="table responsive">...</table>
 ```
 * wrapper around
 ```html
