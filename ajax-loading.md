@@ -1,10 +1,8 @@
-##Summary
-js > cosmos-modules > ajax-loading
+## Summary
+> [js/modules/ajax-loading](https://github.com/archco/cosmos-css/blob/master/src/js/modules/ajax-loading.js)  
+[scss/components/ajax-loading](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_ajax-loading.scss)
 
-##Usage
+## Usage
+```html
+<div id="ajax-loading"></div>
 ```
-  <div id="ajax-loading"></div>
-```
-
-##Etc
-[New component - loading icon](https://github.com/archco/cosmos-css/issues/17)
