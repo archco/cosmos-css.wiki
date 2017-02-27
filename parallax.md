@@ -1,12 +1,10 @@
-##Summary
-js > cosmos-modules > parallax
+## Summary
+> [js/modules/parallax](https://github.com/archco/cosmos-css/blob/master/src/js/modules/parallax.js)  
+[scss/components/parallax](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_parallax.scss)
 
-##Usage
+## Usage
+```html
+<div class="parallax" data-height="300">
+  <img src="background-image.jpg">
+</div>
 ```
-  <div class="parallax" data-height="300">
-    <img src="background-image.jpg">
-  </div>
-```
-
-##Etc
-[sass component parallax - 구조 개선](https://github.com/archco/cosmos-css/issues/5)
