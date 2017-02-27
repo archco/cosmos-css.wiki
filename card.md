@@ -1,16 +1,16 @@
-##Summary
-sass > components > card
+## Summary
+> [scss/components/card](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_card.scss)
 
-###Option Keywords
+### Option Keywords
 - size: `small` `large` (default: medium)
 - direction: `horizontal` (default: vertical)
 - display: `inline` (default: block)
 - hover: `hoverable`
 - contents: `card-image` `card-title` `card-content`
 
-##Usage
-###Vertical Card (default)
-```
+## Usage
+### Vertical Card (default)
+```html
 <div class="card">
   <div class="card-image">
     <img src="card-image.jpg">
@@ -21,8 +21,8 @@ sass > components > card
   </div>
 </div>
 ```
-###Horizontal Card
-```
+### Horizontal Card
+```html
 <div class="card horizontal large">
   <div class="card-image">
     <img src="image.jpg">
@@ -32,8 +32,8 @@ sass > components > card
   </div>
 </div>
 ```
-###Inline
-```
+### Inline
+```html
 <div class="card inline small">
   <div class="card-image">
     <img src="image.jpg">
@@ -43,8 +43,8 @@ sass > components > card
   </div>
 </div>
 ```
-###Hoverable
-```
+### Hoverable
+```html
 <a href="#" class="card small hoverable">
   <div class="card-image">
     <img src="image.jpg">
