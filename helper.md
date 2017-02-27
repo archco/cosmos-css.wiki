@@ -1,5 +1,5 @@
 ##Summary
-> [sass/components/helper](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_helper.scss)
+> [scss/components/helper](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_helper.scss)
 
 ## Usage
 ### Toggling content
