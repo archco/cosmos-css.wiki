@@ -1,6 +1,6 @@
 ## Summary
-> [js/modules/modal](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/modal.js)  
-[sass/components/modal](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_modal.scss)
+> [js/modules/modal](https://github.com/archco/cosmos-css/blob/master/src/js/modules/modal.js)  
+[scss/components/modal](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_modal.scss)
 
 ## Usage
 ### on HTML
