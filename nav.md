@@ -1,6 +1,7 @@
 ##Summary
-> [sass/components/nav](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_nav.scss)  
-[js/modules/nav](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/nav.js)
+> [js/modules/nav](https://github.com/archco/cosmos-css/blob/master/src/js/modules/nav.js)  
+[scss/components/nav](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_nav.scss)  
+
 
 ### Option Keywords
 - `nav-header`
