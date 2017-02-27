@@ -1,13 +1,16 @@
-##Summary
-sass > components > pagination
+## Summary
+> [scss/components/pagination](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_pagination.scss)
 
-##Usage
-    <ul class="pagination">
-      <li class="disabled"><span>Prev</span></li>
-      <li><a href="#">1</a></li>
-      <li><a href="#">2</a></li>
-      <li class="active"><a href="#">3</a></li>
-      <li><a href="#">4</a></li>
-      <li><a href="#">5</a></li>
-      <li><a href="#">Next</a></li>
-    </ul>
+## Usage
+```html
+<ul class="pagination">
+  <li class="disabled"><span>Prev</span></li>
+  <li><a href="#">1</a></li>
+  <li><a href="#">2</a></li>
+  <li class="active"><a href="#">3</a></li>
+  <li><a href="#">4</a></li>
+  <li><a href="#">5</a></li>
+  <li><a href="#">Next</a></li>
+</ul>
+```
+    
