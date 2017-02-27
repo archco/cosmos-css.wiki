@@ -1,9 +1,9 @@
-##Summary
-sass > components > form
+## Summary
+> [scss/components/form](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_form.scss)
 
-##Usage
-###default (block)
-```
+## Usage
+### default (block)
+```html
 <form>
   <fieldset>
     <legend>Form</legend>
@@ -21,8 +21,8 @@ sass > components > form
   </fieldset>
 </form>
 ```
-###form-inline
-```
+### form-inline
+```html
 <form class="form-inline">
   <!-- form contents -->
 </form>
