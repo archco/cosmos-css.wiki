@@ -1,6 +1,6 @@
 ## Summary
-> [js/modules/dropdown](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/dropdown.js)  
-[sass/components/dropdown](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_dropdown.scss)
+> [js/modules/dropdown](https://github.com/archco/cosmos-css/blob/master/src/js/modules/dropdown.js)  
+[scss/components/dropdown](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_dropdown.scss)
 
 ## Usage
 ### Hover Dropdown
@@ -26,7 +26,7 @@
 </div>
 ```
 ### Content Align
-- ~~Center (default)~~ [read issue](https://github.com/archco/cosmos-css/issues/63)
+- ~~Center (default)~~ [read issue #63](https://github.com/archco/cosmos-css/issues/63)
 - Left (default)
 ```html
   <ul class="dropdown-content" data-align="left">
