@@ -1,5 +1,6 @@
 ## Summary
-> [js/modules/tab](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/tab.js)
+> [js/modules/tab](https://github.com/archco/cosmos-css/blob/master/src/js/modules/tab.js)  
+[scss/components/tab](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_tab.scss)
 
 ## Usage
 ### Default
