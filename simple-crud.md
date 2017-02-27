@@ -1,7 +1,8 @@
 ## Summary
+> [js/modules/simple-crud](https://github.com/archco/cosmos-css/blob/master/src/js/modules/simple-crud.js)  
+[sass/components/simple-crud](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_simple-crud.scss)
+
 A module that helps you to easily work with CRUD within a single page.
-> [js/modules/simple-crud](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/simple-crud.js)  
-[sass/components/simple-crud](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_simple-crud.scss)
 
 ## Usage
 html structure
