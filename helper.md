@@ -4,9 +4,9 @@
 ## Usage
 ### Toggling content
 ```html
-  <p class="show">paragraph</p>
-  <p class="hide">paragraph</p>
-  <p class="invisible">paragraph</p>
+  <p class="display-show">paragraph</p>
+  <p class="display-hide">paragraph</p>
+  <p class="display-invisible">paragraph</p>
 ```
 ### Fonts
 ```html
@@ -16,9 +16,9 @@
 ```
 ### Align
 ```html
-  <p class="center">center align.</p>
-  <p class="left">left align.</p>
-  <p class="right">right align.</p>
+  <p class="align-center">center align.</p>
+  <p class="align-left">left align.</p>
+  <p class="align-right">right align.</p>
   <div class="flex-center-container">
     <div class="center-block">
       <p>vertically centering.</p>
