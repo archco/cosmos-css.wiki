@@ -1,5 +1,5 @@
 ## Summary
-> [sass/components/badge](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_badge.scss)
+> [scss/components/badge](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_badge.scss)
 
 ## Usage
 ### Default Badge
