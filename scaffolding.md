@@ -1,5 +1,5 @@
 ## Summary
-> [sass/components/scaffolding](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_scaffolding.scss)
+> [scss/components/scaffolding](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_scaffolding.scss)
 
 ## Tags Default Setting
 ### Link
