@@ -1,5 +1,6 @@
 ## Summary
-> [js/modules/collapse](https://github.com/archco/cosmos-css/blob/master/src/cosmos/js/modules/collapse.js)
+> [js/modules/collapse](https://github.com/archco/cosmos-css/blob/master/src/js/modules/collapse.js)  
+[scss/components/collapse](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_collapse.scss)
 
 ## Usage
 ### Collapse
