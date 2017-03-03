@@ -31,7 +31,7 @@
 ## Notes
 ### Button text color
 > [issue #70](https://github.com/archco/cosmos-css/issues/70)  
-[variable.scss](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/_variable.scss#L103)
+[variable.scss](https://github.com/archco/cosmos-css/blob/master/src/scss/_variable.scss#L135)
 
 ```sass
 // If this set false, button color will be contrast color based by background color.
