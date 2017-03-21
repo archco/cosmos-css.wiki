@@ -1,7 +1,11 @@
 ## Summary
 > [scss/components/scaffolding](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_scaffolding.scss)
 
-## Tags Default Setting
+- [Tags Default](#tags-default)
+- [Optional Class](#optional-class)
+
+
+## Tags Default
 ### Link
 > Issue [#44](https://github.com/archco/cosmos-css/issues/44)
 
@@ -53,8 +57,8 @@ The default link causes an underline when hovering. Do one of the following to w
 </div>
 ```
 
-## Scaffolding Tags with Optional Class
-### `.pad`
+## Optional Class
+### pad
 * article with `.pad`
 ```html
   <article class="pad">...</article>
@@ -63,8 +67,34 @@ The default link causes an underline when hovering. Do one of the following to w
 ```html
   <section class="pad">...</section>
 ```
-### `.accent`
+### accent
 * heading with `.accent`
 ```html
   <h1 class="accent">...</h1>
+```
+
+### list
+- `.list`
+```html
+<ul class="list">
+  <li>item 1</li>
+  <li>item 2</li>
+  <li>item 3</li>
+</ul>
+```
+- `.list-group`
+```html
+<ul class="list-group">
+  <li>item 1</li>
+  <li>item 2</li>
+  <li>item 3</li>
+</ul>
+```
+- `.list-horizontal`
+```html
+<ul class="list-horizontal">
+  <li>item 1</li>
+  <li>item 2</li>
+  <li>item 3</li>
+</ul>
 ```
