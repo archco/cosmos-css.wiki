@@ -1,11 +1,11 @@
 ## Summary
 > [scss/components/scaffolding](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_scaffolding.scss)
 
-- [Tags Default](#tags-default)
+- [Tag Defaults](#tag-defaults)
 - [Optional Class](#optional-class)
 
 
-## Tags Default
+## Tag Defaults
 ### Link
 > Issue [#44](https://github.com/archco/cosmos-css/issues/44)
 
