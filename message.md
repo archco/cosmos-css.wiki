@@ -10,17 +10,15 @@ Available color keywords (based by [color-set](https://github.com/archco/cosmos-
 ```html
 <div class="message-box success">
   <span>This is message box.</span>
-  <button class="btn-close-message"><i class="fa fa-times" aria-hidden="true"></i></button>
+  <button class="btn-close at-right-middle"><i class="fa fa-times" aria-hidden="true"></i></button>
 </div>
 ```
 ### Use Script
 in html
 ```html
-  <div id="message-container"></div>
+<div id="message-container"></div>
 ```
 in script
 ```javascript
-<script>
-  showMessage('Error message', 'error');
-</script>
+showMessage('Error message', 'error');
 ```
