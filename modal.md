@@ -18,7 +18,7 @@
 ```
 ### on JS
 ```javascript
-<script>
-  Modal.dialog("Hello, World!");
-</script>
+// use helper.
+modalDialog("Hello, World!");
+
 ```
