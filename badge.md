@@ -24,12 +24,11 @@ Available color keywords: primary, secondary, info, success, warning, danger, er
 <a href="#">New Blog <span class="badge rounded success">4</span></a>
 ```
 
-### Icon Badge
+### Badge with Stacked Font Awesome Icon
 ```html
-<p>
-  text and 
-  <span class="badge icon info">
-    <i class="fa fa-bell-o" aria-hidden="true"></i>
-  </span>
-</p>
+<span class="fa-stack fa-lg">
+  <i class="fa fa-square fa-stack-2x"></i>
+  <i class="fa fa-bell fa-stack-1x fa-inverse"></i>
+  <span class="badge in-icon danger">8,888</span>
+</span>
 ```
