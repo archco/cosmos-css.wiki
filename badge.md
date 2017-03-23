@@ -25,6 +25,8 @@ Available color keywords: primary, secondary, info, success, warning, danger, er
 ```
 
 ### Badge with Stacked Font Awesome Icon
+> Link: [http://fontawesome.io/examples/#stacked](http://fontawesome.io/examples/#stacked)
+
 ```html
 <span class="fa-stack fa-lg">
   <i class="fa fa-square fa-stack-2x"></i>
