@@ -13,6 +13,7 @@
 ### JS Modules
 - [Ajax-loading](https://github.com/archco/cosmos-css/wiki/ajax-loading)
 - [Button-js](https://github.com/archco/cosmos-css/wiki/button-js)
+- [Chip](https://github.com/archco/cosmos-css/wiki/chip)
 - [Collapse](https://github.com/archco/cosmos-css/wiki/collapse)
 - [Dropdown](https://github.com/archco/cosmos-css/wiki/dropdown)
 - [Message](https://github.com/archco/cosmos-css/wiki/message)
