@@ -34,7 +34,7 @@ Button.addBtnClose(panel, {
 });
 ```
 
-- methods
+## Methods
 ### addBtnClose
 - syntax
 ```javascript
