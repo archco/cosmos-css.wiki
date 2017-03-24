@@ -3,7 +3,7 @@
 
 - [Usage](#usage)
 - [Notes](#notes)
-- [btn-close](#btn-close)
+- [btn-close](https://github.com/archco/cosmos-css/wiki/button-js)
 
 ### Option Keywords
 - [color-set](https://github.com/archco/cosmos-css/wiki/color-set): primary, secondary, info, success, warning, danger, error
@@ -42,53 +42,3 @@
 $button-color-is-enable: false; 
 ```
 
-## btn-close
-> [js/modules/button.js](https://github.com/archco/cosmos-css/blob/master/src/js/modules/button.js)
-
-The helper module for element or layout with close button. This module used in message.js, modal.js, and more.
-- Usage
-```html
-<!-- in html -->
-<span>test text<button class="btn-close">✖</button>
-<div class="pad bg-color-secondary" style="position:relative;">
-  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
-  <button class="btn-close at-corner">✖</button>
-</div>
-```
-```javascript
-// in javascript
-import { Button } from 'cosmos-css';
-
-var panel = document.querySelector('#panel');
-Button.addBtnClose(panel, {
-  close_position: 'corner',
-  close_style: 'icon'
-}, function (event) {
-  // click event handler
-});
-```
-
-- methods
-### addBtnClose
-- syntax
-```javascript
-Button.addBtnClose(element, option = {}, callback = null);
-```
-- parameters
-  - element: Element, target element.
-  - option: Object, options.
-  - callback: function, click event handler.
-- return: void
-- Options
-```javascript
-{
-  close_enable: true,
-  close_action: 'remove', // remove | hide
-  close_position: 'default', // default | corner | right_middle
-  close_style: 'default', // default | icon
-  close_content: {
-    default: '✖',
-    icon: `<i class="fa fa-times" aria-hidden="true"></i>`
-  }
-}
-```
