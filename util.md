@@ -30,14 +30,12 @@ Util.eventOnSelector(selector, type, listener[, useCapture]);
 ```
 
 - Parameters
-  - selector: string, selector for querySelectorAll().
-  - type: string, event type.
-  - listener: function, event listener.
-  - useCapture: boolean, (optional) default=false. 
+  - selector: {String} selector for querySelectorAll().
+  - type: {String} event type.
+  - listener: {Function} event listener.
+  - useCapture: {boolean} (optional) default=false. 
 
-- Return
-  - If no exists selected elements: **null**
-  - else if call addEventLister() was successfully: **number** (number of effected elements)
+- Return: {Number|null} number of effected elements or null.
 
 ### findAncestor
 - Syntax
@@ -45,10 +43,9 @@ Util.eventOnSelector(selector, type, listener[, useCapture]);
 Util.findAncestor(element, selector);
 ```
 - Parameters
-  - element: Element, current element.
-  - selector: string, selector string.
-- Return
-  - element
+  - element: {Element} current element.
+  - selector: {String} selector string.
+- Return: {Element|null}
 
 ### wrap
 Wrap each match elements by div.wrapper.
@@ -57,10 +54,9 @@ Wrap each match elements by div.wrapper.
 Util.wrap(target, wrapper);
 ```
 - Parameters
-  - target: string, target's query selector.
-  - wrapper: string, wrapper's class name. (e.g. 'wrapper' -> `<div class="wrapper">`
-- Return
-  - void
+  - target: {String} target's query selector.
+  - wrapper: {String} wrapper's class name. (e.g. 'wrapper' -> `<div class="wrapper">`
+- Return: {void}
 
 ### wrapAll
 Wrapping all matched elements inside to div.wrapper.
@@ -69,7 +65,15 @@ Wrapping all matched elements inside to div.wrapper.
 Util.wrapAll(target, wrapper);
 ```
 - Parameters
-  - target: string, target's query selector.
-  - wrapper: string, wrapper's class name. (e.g. 'wrapper' -> `<div class="wrapper">`
-- Return
-  - void
+  - target: {String} target's query selector.
+  - wrapper: {String} wrapper's class name. (e.g. 'wrapper' -> `<div class="wrapper">`
+- Return: {void}
+
+### locationSearchToObject
+location.search to Object.
+- Syntax
+```javascript
+Util.locationSearchToObject();
+```
+
+- Return: {Object}
