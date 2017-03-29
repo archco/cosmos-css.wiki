@@ -76,4 +76,26 @@ location.search to Object.
 Util.locationSearchToObject();
 ```
 
-- Return: {Object}
+- Return: {Object|null}
+
+### searchToObject
+> [HTMLAnchorElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLAnchorElement)  
+Convert HTMLAnchorElement.search to object.
+- Syntax
+```javascript
+Util.searchToObject(search);
+```
+- Parameter
+  - search: {String} value of HTMLAnchorElement.search
+- Return: {Object|null}
+
+### isContains
+Returns true if "big object" contains "small object".
+- Syntax
+```javascript
+Util.isContains(big, small);
+```
+- Parameter
+  - big: {mix}
+  - small: {mix}
+- Return: {Boolean}
