@@ -32,7 +32,14 @@
     <div class="float-left box-line">this is left.</div>
   </div>
 ```
-
+### Position
+```html
+  <!-- fixed top -->
+  <div class="fixed-top">It's fixed on top.</div>
+  <!-- sticky top -->
+  <div class="sticky-top">It'll be sticky on top.</div>
+```
+**Note:** `.sticky-top` isn't supported in IE and Edge. it will be as static(initial value).
 ### Color
 > This uses [color-set](https://github.com/archco/cosmos-css/wiki/color-set)
 
