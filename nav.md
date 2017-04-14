@@ -69,6 +69,17 @@
 </nav>
 ```
 
+### Nav Position
+It used [helper#position](https://github.com/archco/cosmos-css/wiki/helper#position).
+```html
+<!-- fixed top nav -->
+<nav class="navbar fixed-top">...</nav>
+
+<!-- sticky top nav -->
+<nav class="navbar sticky-top">...</nav>
+```
+**Note**: `.sticky-top` isn't supported in IE and Edge. it will be as static(initial value).
+
 ### Activator (Beta version)
 * read detail [issue #83](https://github.com/archco/cosmos-css/issues/83)
 * usage
