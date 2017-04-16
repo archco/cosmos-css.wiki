@@ -32,6 +32,12 @@
   <button class="btn" disabled>Button</button>
 ```
 
+### Button is loading
+This uses [loader](https://github.com/archco/cosmos-css/wiki/loader)
+```html
+<button class="btn is-loading">loading</button>
+```
+
 ## Notes
 ### Button text color
 > [issue #70](https://github.com/archco/cosmos-css/issues/70)  
