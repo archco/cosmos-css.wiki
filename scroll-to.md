@@ -5,11 +5,15 @@
 ## Usage
 ### Basic
 ```html
-<button id="scroll-to-top">Top</button>
+<div class="scroll-to-container">
+  <button class="scroll-to-top">Top</button>
+  <button class="scroll-to-bottom">Bottom</button>
+</div>
 ```
 ### Font Awesome Icon
 ```html
-<button id="scroll-to-top">
-  <i class="fa fa-chevron-up" aria-hidden="true"></i>
-</button>
+<div class="scroll-to-container">
+  <button class="scroll-to-top"><i class="fa fa-chevron-up" aria-hidden="true"></i></button>
+  <button class="scroll-to-bottom"><i class="fa fa-chevron-down" aria-hidden="true"></i></button>
+</div>
 ```
