@@ -51,3 +51,8 @@
   <div class="bg-color-secondary">...</div>
   <div class="bg-color-success">...</div>
 ```
+
+### Caret
+```html
+<span class="caret"></span>
+```
