@@ -35,6 +35,7 @@ let nodes = ElementUtil.getElements(selector, base = document);
 - Param  {Element} [ base = document ]
 - Return {NodeList}
 
+## Class Functions
 ### addClass
 - Syntax
 ```javascript
@@ -61,3 +62,99 @@ ElementUtil.toggleClass(selector, className);
 - Param {String} selector
 - Param {String} className
 - Return {void}
+
+## Display Functions
+### hide
+- Syntax
+```javascript
+ElementUtil.hide(selector);
+```
+- Param {String} selector
+- Return {void}
+
+### show
+- Syntax
+```javascript
+ElementUtil.show(selector);
+```
+- Param {String} selector
+- Return {void}
+
+### toggleShow
+- Syntax
+```javascript
+ElementUtil.toggleShow(selector);
+```
+- Param {String} selector
+- Retur {void}
+
+## Filter Functions
+### filter
+- Syntax
+```javascript
+let hit = ElementUtil.filter(selector, filter, htmlMode = false);
+```
+- Param {String} selector
+- Param {String} filter
+- Param {Boolean} [ htmlMode = false ] - If default, filtered by textContent. If this value is true, filtered by innerHTML.
+
+## Sort Functions
+### sortElements
+- Syntax
+```javascript
+ElementUtil.sortElements(selector, itemSelector);
+```
+- Param {String} selector - parent element. (e.g. 'ul')
+- Param {String} itemSelector - child items. (e.g. 'li')
+- Return {void}
+- Example
+  - html
+  ```html
+  <ul class="list">
+    <li data-sort-value="3">three</li>
+    <li data-sort-value="100">one-hundred</li>
+    <li data-sort-value="2000">two-thousand</li>
+  </ul>
+  ```
+  - script
+  ```javascript
+  ElementUtil.sortElements('ul.list', 'li');
+  ```
+
+### sortTable
+- Syntax
+```javascript
+ElementUtil.sortTable(selector);
+```
+- Param {String} selector
+- Return {void}
+- Example
+  - html
+  ```html
+  <table class="table">
+    <thead>
+      <tr>
+        <th>column 1</th>
+        <th>column 2</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>America</td>
+        <td data-sort-value="200">cell value</td>
+      </tr>
+      <tr>
+        <td>Europe</td>
+        <td data-sort-value="1200">cell value</td>
+      </tr>
+      <tr>
+        <td>Asia</td>
+        <td data-sort-value="300">cell value</td>
+      </tr>
+    </tbody>
+  </table>
+  ```
+  - script
+  ```javascript
+  ElementUtil.sortTable('table.table');
+  ```
