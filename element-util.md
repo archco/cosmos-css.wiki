@@ -86,7 +86,7 @@ ElementUtil.show(selector);
 ElementUtil.toggleShow(selector);
 ```
 - Param {String} selector
-- Retur {void}
+- Return {void}
 
 ## Filter Functions
 ### filter
@@ -97,6 +97,7 @@ let hit = ElementUtil.filter(selector, filter, htmlMode = false);
 - Param {String} selector
 - Param {String} filter
 - Param {Boolean} [ htmlMode = false ] - If default, filtered by textContent. If this value is true, filtered by innerHTML.
+- Return {Number} hit number
 
 ## Sort Functions
 ### sortElements
@@ -111,9 +112,9 @@ ElementUtil.sortElements(selector, itemSelector);
   - html
   ```html
   <ul class="list">
-    <li data-sort-value="3">three</li>
-    <li data-sort-value="100">one-hundred</li>
-    <li data-sort-value="2000">two-thousand</li>
+    <li data-sort-value="0003">three</li>
+    <li data-sort-value="0100">one-hundred</li>
+    <li data-sort-value="2000">two-thousands</li>
   </ul>
   ```
   - script
@@ -141,15 +142,15 @@ ElementUtil.sortTable(selector);
     <tbody>
       <tr>
         <td>America</td>
-        <td data-sort-value="200">cell value</td>
+        <td data-sort-value="2017-01-01">cell value</td>
       </tr>
       <tr>
         <td>Europe</td>
-        <td data-sort-value="1200">cell value</td>
+        <td data-sort-value="2017-03-02">cell value</td>
       </tr>
       <tr>
         <td>Asia</td>
-        <td data-sort-value="300">cell value</td>
+        <td data-sort-value="2017-05-04">cell value</td>
       </tr>
     </tbody>
   </table>
