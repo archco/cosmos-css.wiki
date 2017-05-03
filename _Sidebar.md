@@ -28,3 +28,4 @@
 ### JS Libraries
 - [Util](https://github.com/archco/cosmos-css/wiki/util)
 - [Color](https://github.com/archco/cosmos-css/wiki/color)
+- [ElementUtil](https://github.com/archco/cosmos-css/wiki/element-util)
