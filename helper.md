@@ -56,3 +56,9 @@
 ```html
 <span class="caret"></span>
 ```
+
+### Arrow
+```html
+<span class="arrow"></span>
+<span class="arrow right"></span>
+```
