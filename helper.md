@@ -55,6 +55,7 @@
 ### Caret
 ```html
 <span class="caret"></span>
+<span class="caret up"></span>
 ```
 
 ### Arrow
