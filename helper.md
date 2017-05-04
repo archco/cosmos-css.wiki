@@ -1,4 +1,4 @@
-##Summary
+## Summary
 > [scss/components/helper](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_helper.scss)
 
 ## Usage
