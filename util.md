@@ -4,24 +4,18 @@
 The javascript utilities.
 
 ### Usage
-* If want import as library in webpack modules.
 ```javascript
-import { Util } from 'cosmos-css';
-
-Util.wrap('div.target', 'wrapper');
-```
-* If want call it via window.Comos object.
-```javascript
-// In your app.js (webpack entry file)
 import Cosmos from 'cosmos-css';
-window.Cosmos = Cosmos;
-...
-// and call Util
-let parent = Cosmos.Util.findAncestor(element, 'div.parent');
+let isMobile = Cosmos.lib.Util.isMobileSize();
+// --- or ---
+import { Util } from 'cosmos-css';
+let obj = Util.locationSearchToObject();
 ```
 
 ## Functions
 ### eventOnSelector
+**will be deprecated.** use instead [ElementUtil.addListener()](https://github.com/archco/cosmos-css/wiki/element-util#addlistener)
+
 The helper function that if exists selected elements by querySelectorAll(), adds event listener each one.
 
 - Syntax
@@ -38,6 +32,8 @@ Util.eventOnSelector(selector, type, listener[, useCapture]);
 - Return: {Number|null} number of effected elements or null.
 
 ### findAncestor
+**will be deprecated.** use instead [ElementUtil.findAncestor()](https://github.com/archco/cosmos-css/wiki/element-util#findancestor)
+
 - Syntax
 ```javascript
 Util.findAncestor(element, selector);
@@ -48,6 +44,8 @@ Util.findAncestor(element, selector);
 - Return: {Element|null}
 
 ### wrap
+**will be deprecated.** use instead [ElementUtil.wrap()](https://github.com/archco/cosmos-css/wiki/element-util#wrap)
+
 Wrap each match elements by div.wrapper.
 - Syntax
 ```javascript
@@ -59,6 +57,8 @@ Util.wrap(target, wrapper);
 - Return: {void}
 
 ### wrapAll
+**will be deprecated.** use instead [ElementUtil.wrapAll()](https://github.com/archco/cosmos-css/wiki/element-util#wrapall)
+
 Wrapping all matched elements inside to div.wrapper.
 - Syntax
 ```javascript
@@ -73,29 +73,34 @@ Util.wrapAll(target, wrapper);
 location.search to Object.
 - Syntax
 ```javascript
-Util.locationSearchToObject();
+let obj = Util.locationSearchToObject();
 ```
-
-- Return: {Object|null}
+- Return {Object|null}
 
 ### searchToObject
 > [HTMLAnchorElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLAnchorElement)  
 Convert HTMLAnchorElement.search to object.
 - Syntax
 ```javascript
-Util.searchToObject(search);
+let obj = Util.searchToObject(search);
 ```
-- Parameter
-  - search: {String} value of HTMLAnchorElement.search
-- Return: {Object|null}
+- Param {String} search - value of HTMLAnchorElement.search
+- Return {Object|null}
 
 ### isContains
 Returns true if "big object" contains "small object".
 - Syntax
 ```javascript
-Util.isContains(big, small);
+let bool = Util.isContains(big, small);
 ```
-- Parameter
-  - big: {mix}
-  - small: {mix}
+- Param {mixed} big
+- Param {mixed} small
 - Return: {Boolean}
+
+### isMobileSize
+- Syntax
+```javascript
+let bool = Util.isMobileSize(size = 800);
+```
+- Param {Number} [ size = 800 ] - width (px)
+- Return {Boolean}
