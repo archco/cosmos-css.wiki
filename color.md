@@ -4,20 +4,12 @@
 javascript color utilities.
 
 ### Usage
-* If want import as library in webpack modules.
 ```javascript
-import { Color } from 'cosmos-css';
-
-let value = Color.lightness('#fff');
-```
-* If want call it via window.Comos object.
-```javascript
-// In your app.js (webpack entry file)
 import Cosmos from 'cosmos-css';
-window.Cosmos = Cosmos;
-...
-// and call Color
-let color = Cosmos.Color.contrast('#6699CC');
+let lightness = Cosmos.lib.Color.lightness('#dde4e9');
+// --- or ---
+import { Color } from 'cosmos-css';
+let value = Color.contrast('#28a745');
 ```
 
 ## Static Methods
