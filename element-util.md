@@ -35,6 +35,58 @@ let nodes = ElementUtil.getElements(selector, base = document);
 - Param  {Element} [ base = document ]
 - Return {NodeList}
 
+### addListener
+Add event listener on selector.
+- Syntax
+```javascript
+let effected = ElementUtil.addListener(selector, type, listener, useCapture = false);
+```
+- Param {String} selector
+- Param {String} type - event type.
+- Param {Function} listener
+- Param {Boolean} [ useCapture = false ]
+- Return {Number} - length of elements.
+
+### findAncestor
+- Syntax
+```javascript
+let element = ElementUtil.findAncestor(element, selector);
+```
+- Param {Element|String} element or querySelector - base element.
+- Param {String} selector - ancestor's querySelector.
+- Return {Element|null}
+
+### wrap
+wrap elements by div.wrapper, one by one.
+- Syntax
+```javascript
+ElementUtil.wrap(selector, className, tagName = 'DIV');
+```
+- Param {String} selector
+- Param {String} className - wrapper's class name.
+- Param {String} [ tagName = 'DIV' ] - wrapper's tag name.
+- Return {void}
+
+### wrapAll
+wrap all elements inside to div.wrapper.
+- Syntax
+```javascript
+ElementUtil.wrapAll(selector, className);
+```
+- Param {String} selector
+- Param {String} className - wrapper's class name.
+- Param {String} [ tagName = 'DIV' ] - wrapper's tag name.
+- Return {void}
+
+### submitConfirm
+- Syntax
+```javascript
+ElementUtil.submitConfirm(selector, message = 'Are you confirm?');
+```
+- Param {String|Element|NodeList} selector
+- Param {String} [ message = 'Are you confirm?' ]
+- Return {void}
+
 ## Class Functions
 ### addClass
 - Syntax
