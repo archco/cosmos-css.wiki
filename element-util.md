@@ -4,11 +4,13 @@
 The utility library for DOM Elements.
 ## Usage
 ```javascript
-import { Util } from 'cosmos-css';
-const ElementUtil = Util.ElementUtil;
-
+import Cosmos from 'cosmos-css';
+Cosmos.lib.ElementUtil.wrap('.my-list', 'list-wrapper');
+// --- or ---
+import { ElementUtil } from 'cosmos-css';
 ElementUtil.addClass('#target', 'success');
 ```
+
 ### Functions
 - [Element Functions](#element-functions)
 - [Class Functions](#class-functions)
