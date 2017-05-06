@@ -37,3 +37,21 @@
 ```html
   <div class="accordion-head active">...</div>
 ```
+
+### Collapse with icon
+Available class: `with-plus`, `with-caret` and `with-arrow`
+```html
+<!-- collapse with icon -->
+<div class="collapse-toggle with-plus" data-target="#panel1">Panel One</div>
+
+<!-- accordion with icon -->
+<ul class="accordion">
+  <li>
+    <div class="accordion-head with-caret">List item 1</div>
+    <div class="accordion-body">
+    ...  
+    </div>
+  </li>
+  ...
+</ul>
+```
