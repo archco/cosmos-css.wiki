@@ -49,3 +49,27 @@ Available color keywords: primary, secondary, info, success, warning, danger, er
   ...
 </ul>
 ```
+
+### Vertical Tab
+```html
+<div class="row">
+  <div class="col-sm-2">
+    <ul class="tab-vertical">
+      <li><a class="tab-link" href="#tab1">tab 1</a></li>
+      <li><a class="tab-link active" href="#tab2">tab 2</a></li>
+      <li><a class="tab-link" href="#tab3">tab 3</a></li>
+    </ul>
+  </div>
+  <div class="col-sm-10">
+    <div class="tab-content" id="tab1">
+      tab content..
+    </div>
+    <div class="tab-content" id="tab2">
+      tab content..
+    </div>
+    <div class="tab-content" id="tab3">
+      tab content..
+    </div>
+  </div>
+</div>
+```
