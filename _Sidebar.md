@@ -7,6 +7,7 @@
 - [Grid](https://github.com/archco/cosmos-css/wiki/grid)
 - [Helper](https://github.com/archco/cosmos-css/wiki/helper)
 - [Image](https://github.com/archco/cosmos-css/wiki/image)
+- [List](https://github.com/archco/cosmos-css/wiki/list)
 - [Loader](https://github.com/archco/cosmos-css/wiki/loader)
 - [Pagination](https://github.com/archco/cosmos-css/wiki/pagination)
 - [Scaffolding](https://github.com/archco/cosmos-css/wiki/scaffolding)
