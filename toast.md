@@ -17,7 +17,7 @@ let toast = Toast.makeText(text, duration = 3000, option = {});
 ```
 - Param {String} text
 - Param {Number} [ duration = 3000 ] - The duration of text showing. (ms)
-- Param {Object} [ option = {} ]
+- Param {Object} [ option = {} ] - [toast-option](#toast-option)
 - Return {Toast} - instance of Toast.
 
 ### show
@@ -27,3 +27,11 @@ public method. Display Toast.
 toast.show();
 ```
 - Return {void}
+
+### toast-option
+```javascript
+let toastOption = {
+  log_enable: true, // Enable console.log() when toast.show().
+  close_type: 'remove', // 'hide' or 'remove'
+};
+```
