@@ -72,29 +72,3 @@ The default link causes an underline when hovering. Do one of the following to w
 ```html
   <h1 class="accent">...</h1>
 ```
-
-### list
-- `.list`
-```html
-<ul class="list">
-  <li>item 1</li>
-  <li>item 2</li>
-  <li>item 3</li>
-</ul>
-```
-- `.list-group`
-```html
-<ul class="list-group">
-  <li>item 1</li>
-  <li>item 2</li>
-  <li>item 3</li>
-</ul>
-```
-- `.list-horizontal`
-```html
-<ul class="list-horizontal">
-  <li>item 1</li>
-  <li>item 2</li>
-  <li>item 3</li>
-</ul>
-```
