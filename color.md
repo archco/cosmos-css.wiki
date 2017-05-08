@@ -17,25 +17,22 @@ let value = Color.contrast('#28a745');
 Hex color convert to RGB array.
 - Syntax
 ```javascript
-  Color.hexToRgb(hex);
+let rgbArray = Color.hexToRgb(hex);
 ```
-- Parameter
-  - hex: string, hex value of color.
-- Return
-  - **array** (e.g. [255, 255, 255]) or **null**
+- Param {String} hex - hex value of color.
+- Return {Array} (e.g. [255, 255, 255])
 
 ### rgbToHex
 RGB values convert to hex color string.
 - Syntax
 ```javascript
-  Color.rgbToHex(red, green, blue);
+let hexColor = Color.rgbToHex(r, g, b, toShort = false);
 ```
-- Parameters
-  - red: number, red value (0~255)
-  - green: number, green value (0~255)
-  - blue: number, blue value (0~255)
-- Return
-  - **string** (e.g. "#FFFFFF")
+- Param {Number} r - red value (0~255)
+- Param {Number} g - green value (0~255)
+- Param {Number} b - blue value (0~255)
+- Param {Boolean} [ toShort = false ] if true, convert to shorthand.
+- Return {String} (e.g. "#ffffff" or "#fff")
 
 ### lightness
 get RGB color's lightness value.
@@ -45,28 +42,24 @@ https://en.wikipedia.org/wiki/HSL_and_HSV#Lightness
 
 - Syntax
 ```javascript
-  Color.lightness(color);
+let value = Color.lightness(color);
 ```
-- Parameter
-  - color: **string** (e.g. "#F00") or **array** (e.g. [255,0,0])
-- Return
-  - **number** (0 ~ 255)
+- Param {String|Array} color
+- Return {Number} (0 ~ 255)
 
 ### contrast
 return contrast color
 > If use contrast method in scss, use function `getContrast($color, $dark, $light)`
 [source](https://github.com/archco/cosmos-css/blob/master/src/cosmos/sass/components/_color-set.scss#L36)
 
-* Syntax
+- Syntax
 ```javascript
-  Color.contrast(color[, dark, light]);
+let color = Color.contrast(color, dark = '#000', light = '#fff');
 ```
-* Parameters
-  * color: **string** (e.g. "#F00") or **array** (e.g. [255,0,0])
-  * dark: (optional)**string**, default of dark color (default value: '#000000')
-  * light: (optional)**string**, default of light color (default value: '#FFFFFF')
-* Return
-  * **string** dark or light value
+- Param {String|Array} color
+- Param {String} [ dark = '#000' ]
+- Param {String} [ light = '#fff' ]
+- Return {String} - dark or light color.
 
 
 
