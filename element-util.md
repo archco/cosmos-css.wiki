@@ -165,9 +165,17 @@ ElementUtil.sortElements(selector, itemSelector);
 - Example
   - html
   ```html
+  <!-- default sort-type: string -->
   <ul class="list">
-    <li data-sort-value="0003">three</li>
-    <li data-sort-value="0100">one-hundred</li>
+    <li>three</li>
+    <li>one-hundred</li>
+    <li>two-thousands</li>
+  </ul>
+
+  <!-- sort-type: number -->
+  <ul class="list" data-sort-type="number">
+    <li data-sort-value="3">three</li>
+    <li data-sort-value="100">one-hundred</li>
     <li data-sort-value="2000">two-thousands</li>
   </ul>
   ```
@@ -190,7 +198,7 @@ ElementUtil.sortTable(selector);
     <thead>
       <tr>
         <th>column 1</th>
-        <th>column 2</th>
+        <th data-sort-type="date">column 2</th>
       </tr>
     </thead>
     <tbody>
