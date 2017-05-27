@@ -26,7 +26,7 @@ The helper module for element or layout with close button. This module used in m
 import { Button } from 'cosmos-css';
 
 var target = document.querySelector('#target');
-Button.addBtnClose(panel, {
+Button.addBtnClose(target, {
   close_position: 'corner',
   close_style: 'icon'
 }, function (event) {
@@ -36,16 +36,15 @@ Button.addBtnClose(panel, {
 
 ## Methods
 ### addBtnClose
-- syntax
+- Syntax
 ```javascript
 Button.addBtnClose(element, option = {}, callback = null);
 ```
-- parameters
-  - element: Element, target element.
-  - option: Object, options.
-  - callback: function, click event handler.
-- return: void
-- Options
+- Param {Element} element - target element.
+- Param {Object} [ option = {} ]
+- Param {Function} [ callback = null ]
+- Return {void}
+### Options
 ```javascript
 {
   close_enable: true,
