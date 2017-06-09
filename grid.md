@@ -1,28 +1,93 @@
 ## Summary
 > [scss/components/grid](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_grid.scss)
 
-number of grid columns: 12
-
-### Usable Column Keyword
-- default (medium and up): `col-1`
-- small: `col-sm-1`
-- medium: `col-md-1`
-- large: `col-lg-1`
+```sass
+// variables of grid.
+$grid-breakpoints: (
+  base: 768px, // default responsive breakpoint: tablet-size.
+  sm: 0,
+  md: 768px,
+  lg: 992px,
+) !default;
+$grid-columns: 12 !default;
+$grid-gutter-width: 1.5rem !default;
+```
 
 ## Usage
-### default (medium and up)
+### Responsive
 ```html
 <div class="row">
-  <div class="col-3">3/12 width</div>
-  <div class="col-5">5/12 width</div>
-  <div class="col-4">4/12 width</div>
+  <div class="col-3">default: size of tablet and up.</div>
+</div>
+<div class="row">
+  <div class="col-sm-6">small: all cases.</div>
+</div>
+<div class="row">
+  <div class="col-md-6">medium: 768px < screen-width < 992px</div>
+</div>
+<div class="row">
+  <div class="col-lg-6">large: greater than or equal to 992px</div>
 </div>
 ```
+
 ### mixed
 ```html
 <div class="row">
   <div class="col-lg-2 col-md-4 col-sm-6">responsive</div>
   <div class="col-lg-2 col-md-4 col-sm-6">responsive</div>
+</div>
+```
+
+### Equal width
+```html
+<div class="container">
+  <div class="row">
+    <div class="col">1 of 3</div>
+    <div class="col">1 of 3</div>
+    <div class="col">1 of 3</div>
+  </div>
+</div>
+```
+
+### Setting one column width
+```html
+<div class="row">
+  <div class="col-sm">1 of 3</div>
+  <div class="col-sm-6">2 of 3 (half of full width)</div>
+  <div class="col-sm">3 of 3</div>
+</div>
+```
+
+### Variable width by content
+```html
+<div class="row">
+  <div class="col-md">col</div>
+  <div class="col-md-auto">Variable width by content</div>
+  <div class="col-md">col</div>
+</div>
+```
+
+### No gutters
+```html
+<div class="row no-gutters">
+  <div class="col">no-gutter column</div>
+  <div class="col">no-gutter column</div>
+</div>
+```
+
+### Offsetting columns
+```html
+<div class="row">
+  <div class="col-md-4">col-md-4</div>
+  <div class="col-md-4 offset-md-4">col-md-4 offset-md-4</div>
+</div>
+```
+
+### Push and pull
+```html
+<div class="row">
+  <div class="col-8 push-8">first but pushed</div>
+  <div class="col-4 pull-4">second but pulled</div>
 </div>
 ```
 
