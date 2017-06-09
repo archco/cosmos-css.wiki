@@ -86,8 +86,8 @@ $grid-gutter-width: 1.5rem !default;
 ### Push and pull
 ```html
 <div class="row">
-  <div class="col-8 push-8">first but pushed</div>
-  <div class="col-4 pull-4">second but pulled</div>
+  <div class="col-8 push-4">first but pushed</div>
+  <div class="col-4 pull-8">second but pulled</div>
 </div>
 ```
 
