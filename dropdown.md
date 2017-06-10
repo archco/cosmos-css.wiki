@@ -32,7 +32,7 @@
   ```
 - Center (It is not works in IE11 - [issue #63](https://github.com/archco/cosmos-css/issues/63))
   ```html
-  <ul class="dropdown-content" data-align="left">
+  <ul class="dropdown-content" data-align="center">
   ```
 - Right
   ```html
