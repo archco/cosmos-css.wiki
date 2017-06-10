@@ -25,13 +25,16 @@
   </ul>
 </div>
 ```
-### Content Align
-- ~~Center (default)~~ [read issue #63](https://github.com/archco/cosmos-css/issues/63)
+### Alignment of dropdown content
 - Left (default)
-```html
+  ```html
   <ul class="dropdown-content" data-align="left">
-```
+  ```
+- Center (It is not works in IE11 - [issue #63](https://github.com/archco/cosmos-css/issues/63))
+  ```html
+  <ul class="dropdown-content" data-align="left">
+  ```
 - Right
-```html
+  ```html
   <ul class="dropdown-content" data-align="right">
-```
+  ```
