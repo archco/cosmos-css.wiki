@@ -63,3 +63,10 @@
 <span class="arrow"></span>
 <span class="arrow right"></span>
 ```
+
+### Box shadow
+```html
+<div class="shadow"></div>
+<div class="shadow-near"></div>
+<div class="shadow-far"></div>
+```
