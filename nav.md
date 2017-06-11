@@ -1,72 +1,51 @@
-##Summary
+## Summary
 > [js/modules/nav](https://github.com/archco/cosmos-css/blob/master/src/js/modules/nav.js)  
 [scss/components/nav](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_nav.scss)  
 
 
-### Option Keywords
-- `nav-header`
-  - `nav-brand` `nav-brand text`
-  - `menu-toggle`
-- menu align
-  - `.menu-left` `.menu-right` `.menu-center` `.menu-between` `.menu-around`
-- `menu-float-wrapper`
-  - `menu-float-left` `menu-float-right`
-- menu item
-  - `hide-only-mobile` `active`
-
 ## Usage
-### Menu align with flexbox
-* available align: `menu-left`, `menu-right`, `menu-center`, `menu-between`, `menu-around`
+### Default
 ```html
 <nav class="navbar">
-  <div class="nav-header">
-    <a class="nav-brand text" href="test.html">Brand Logo</a>
-    <button class="menu-toggle" type="button">
-      <span class="hide">Toggle Navigation</span>
-      <div class="icon-bar1"></div>
-      <div class="icon-bar2"></div>
-      <div class="icon-bar3"></div>
-    </button>
+  <div class="navbar-header">
+    <a href="#" class="navbar-brand">Navbar</a>
+    <button class="navbar-toggle">Toggle Navigation</button>
   </div>
-  <ul class="menu-center">
-    <li class="hide-only-mobile"><a href="#">Home</a></li>
-    <li class="active"><a href="#">active</a></li>
-    <li><a href="#">link</a></li>
-  </ul>
+
+  <div class="navbar-body">
+    <ul class="navbar-nav">
+      <li class="nav-item"><a href="#" class="nav-link">link1</a></li>
+      <li class="nav-item active"><a href="#" class="nav-link">link2</a></li>
+      <li class="nav-item"><a href="#" class="nav-link">link3</a></li>
+    </ul>
+  </div>
 </nav>
 ```
-### Left and Right Menu (float)
+
+### Menu justify with flexbox helper class
 ```html
-<nav class="navbar">
-  <div class="nav-header">
-    <a class="nav-brand text" href="test.html">Brand Logo</a>
-    <button class="menu-toggle" type="button">
-      <span class="hide">Toggle Navigation</span>
-      <div class="icon-bar1"></div>
-      <div class="icon-bar2"></div>
-      <div class="icon-bar3"></div>
-    </button>
-  </div>
-  <div class="menu-float-wrapper">
-    <ul class="menu-float-left">
-      <li class="hide-only-mobile"><a href="#">Home</a></li>
-      <li class="active"><a href="#">active</a></li>
-      <li><a href="#">link</a></li>
-      <li class="dropdown">
-        <button class="dropdown-toggle">dropdown <i class="fa fa-caret-down" aria-hidden="true"></i></button>
+<div class="navbar-body justify-content-between">
+  <!-- left menu -->
+  <ul class="navbar-nav">
+    <li class="nav-item"><a href="#" class="nav-link">left1</a></li>
+    <li class="nav-item active"><a href="#" class="nav-link">left2</a></li>
+    <li class="nav-item"><a href="#" class="nav-link">left3</a></li>
+  </ul>
+  <!-- right menu -->
+  <ul class="navbar-nav">
+    <li class="nav-item"><a href="#" class="nav-link">right</a></li>
+    <li class="nav-item">
+      <div class="dropdown">
+        <button class="dropdown-toggle">dropdown</button>
         <ul class="dropdown-content">
           <li><a href="#">link1</a></li>
           <li><a href="#">link2</a></li>
           <li><a href="#">link3</a></li>
         </ul>
-      </li>
-    </ul>
-    <ul class="menu-float-right">
-      <li><a href="#">Login</a></li>
-      <li><a href="#">Register</a></li>
-    </ul>
-  </div>
-</nav>
+      </div>
+    </li>
+  </ul>
+</div>
 ```
 
 ### Nav Position
