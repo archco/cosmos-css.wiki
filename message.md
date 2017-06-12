@@ -2,7 +2,8 @@
 > [scss/components/message](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_message.scss)  
 [js/modules/message](https://github.com/archco/cosmos-css/blob/master/src/js/modules/message.js)
 
-[color-set](https://github.com/archco/cosmos-css/wiki/color-set)  
+> based on [Color-set](https://github.com/archco/cosmos-css/wiki/color-set)
+
 Available color keywords: default, primary, secondary, info, success, warning, danger, error, light, dark, shade, link
 
 ## Usage
