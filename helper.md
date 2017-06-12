@@ -43,6 +43,8 @@
 ### Color
 > This uses [color-set](https://github.com/archco/cosmos-css/wiki/color-set)
 
+Available color keywords: default, primary, secondary, info, success, warning, danger, error, light, dark, shade, link
+
 ```html
   <!-- text color -->
   <p class="color-primary">...</p>
