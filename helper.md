@@ -41,7 +41,7 @@
 ```
 **Note:** `.sticky-top` isn't supported in IE and Edge. it will be as static(initial value).
 ### Color
-> This uses [color-set](https://github.com/archco/cosmos-css/wiki/color-set)
+> based on [Color-set](https://github.com/archco/cosmos-css/wiki/color-set)
 
 Available color keywords: default, primary, secondary, info, success, warning, danger, error, light, dark, shade, link
 
