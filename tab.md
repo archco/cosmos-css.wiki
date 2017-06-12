@@ -40,7 +40,7 @@ tab.setDefault(0,0); // param1: linkIndex, param2: tabIndex
 ### Tab Tip Color
 > based by [color-set](https://github.com/archco/cosmos-css/wiki/color-set)
 
-Available color keywords: primary, secondary, info, success, warning, danger, error
+Available color keywords: default, primary, secondary, info, success, warning, danger, error, light, dark, shade, link
 
 ```html
 <ul class="tab">
