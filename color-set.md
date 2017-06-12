@@ -2,17 +2,22 @@
 > [scss/components/color-set](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_color-set.scss)
 
 ## Color-set
-Available color keywords: primary, secondary, info, success, warning, danger, error
+Available color keywords: default, primary, secondary, info, success, warning, danger, error, light, dark, shade, link
 
 ```sass
 $color-set: (
-  "primary": $primary-color,
-  "secondary": $secondary-color,
-  "info": $info-color,
-  "success": $success-color,
-  "warning": $warning-color,
-  "danger": $danger-color,
-  "error": $danger-color, // This is same as 'danger'.
+  default: $default-color, // It's half value of background-color and background-color-invert.
+  primary: $primary-color,
+  secondary: $secondary-color,
+  info: $info-color,
+  success: $success-color,
+  warning: $warning-color,
+  danger: $danger-color,
+  error: $danger-color,
+  light: $light-color,
+  dark: $dark-color,
+  shade: $shade-color,
+  link: $link-color,
 );
 ```
 
