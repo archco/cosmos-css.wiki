@@ -6,7 +6,8 @@
 - [btn-close](https://github.com/archco/cosmos-css/wiki/button-js)
 
 ### Option Keywords
-- [color-set](https://github.com/archco/cosmos-css/wiki/color-set): primary, secondary, info, success, warning, danger, error
+- [color-set](https://github.com/archco/cosmos-css/wiki/color-set)
+  Available color keywords: default, primary, secondary, info, success, warning, danger, error, light, dark, shade, link
 - style: `full-width`
 - disabled: `disabled`
 
