@@ -9,7 +9,7 @@
 ### Badge with Color-set
 > [Color-set](https://github.com/archco/cosmos-css/wiki/color-set)
 
-Available color keywords: primary, secondary, info, success, warning, danger, error
+Available color keywords: default, primary, secondary, info, success, warning, danger, error, light, dark, shade, link
 ```html
 <p>text and badge <span class="badge primary">Primary</span></p>
 ```
