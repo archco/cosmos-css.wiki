@@ -8,20 +8,20 @@
 <div class="dropdown">
   <button class="dropdown-btn btn">Hover</button>
   <ul class="dropdown-content">
-    <li><a href="#">hello</a></li>
-    <li class="active"><a href="#">drop</a></li>
-    <li><a href="#">down</a></li>
+    <li class="dropdown-item"><a href="#">Link1</a></li>
+    <li class="dropdown-item active"><a href="#">Link2</a></li>
+    <li class="dropdown-item"><a href="#">Link3</a></li>
   </ul>
 </div>
 ```
 ### Toggle Dropdown
 ```html
 <div class="dropdown">
-  <button class="dropdown-toggle btn">Toggle</button>
+  <button class="dropdown-toggle btn">Dropdown</button>
   <ul class="dropdown-content">
-    <li><a href="#">hello</a></li>
-    <li><a href="#">drop</a></li>
-    <li class="active"><a href="#">down</a></li>
+    <li class="dropdown-item"><a href="#">Link1</a></li>
+    <li class="dropdown-item active"><a href="#">Link2</a></li>
+    <li class="dropdown-item"><a href="#">Link3</a></li>
   </ul>
 </div>
 ```
