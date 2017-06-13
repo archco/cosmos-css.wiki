@@ -7,34 +7,34 @@
 ```html
 <div class="dropdown">
   <button class="dropdown-btn btn">Hover</button>
-  <ul class="dropdown-content">
-    <li class="dropdown-item"><a href="#">Link1</a></li>
-    <li class="dropdown-item active"><a href="#">Link2</a></li>
-    <li class="dropdown-item"><a href="#">Link3</a></li>
-  </ul>
+  <div class="dropdown-content">
+    <a href="#" class="dropdown-item">Link 1</a>
+    <a href="#" class="dropdown-item">Link 2</a>
+    <a href="#" class="dropdown-item">Link 3</a>
+  </div>
 </div>
 ```
 ### Toggle Dropdown
 ```html
 <div class="dropdown">
   <button class="dropdown-toggle btn">Dropdown</button>
-  <ul class="dropdown-content">
-    <li class="dropdown-item"><a href="#">Link1</a></li>
-    <li class="dropdown-item active"><a href="#">Link2</a></li>
-    <li class="dropdown-item"><a href="#">Link3</a></li>
-  </ul>
+  <div class="dropdown-content">
+    <a href="#" class="dropdown-item">Link 1</a>
+    <a href="#" class="dropdown-item">Link 2</a>
+    <a href="#" class="dropdown-item">Link 3</a>
+  </div>
 </div>
 ```
 ### Alignment of dropdown content
 - Left (default)
   ```html
-  <ul class="dropdown-content" data-align="left">
+  <div class="dropdown-content" data-align="left">
   ```
 - Center (It is not works in IE11 - [issue #63](https://github.com/archco/cosmos-css/issues/63))
   ```html
-  <ul class="dropdown-content" data-align="center">
+  <div class="dropdown-content" data-align="center">
   ```
 - Right
   ```html
-  <ul class="dropdown-content" data-align="right">
+  <div class="dropdown-content" data-align="right">
   ```
