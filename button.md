@@ -39,6 +39,50 @@ This uses [loader](https://github.com/archco/cosmos-css/wiki/loader)
 <button class="btn is-loading">loading</button>
 ```
 
+### Button Group
+#### Horizontal button group (default)
+```html
+<div class="btn-group">
+  <button class="btn">Left</button>
+  <button class="btn">Center</button>
+  <button class="btn">Right</button>
+</div>
+```
+
+#### Vertical button group
+```html
+<div class="btn-group-vertical">
+  <button class="btn">Top</button>
+  <button class="btn">Middle</button>
+  <button class="btn">Bottom</button>
+</div>
+```
+
+#### Available content buttons
+- `.btn`, `.btn-flat`, `.dropdown`
+```html
+<div class="btn-group">
+  <div class="dropdown">
+    <button class="dropdown-btn">hover dropdown</button>
+    <div class="dropdown-content">
+      <a href="#" class="dropdown-item">Link 1</a>
+      <a href="#" class="dropdown-item">Link 2</a>
+      <a href="#" class="dropdown-item">Link 3</a>
+    </div>
+  </div>
+  <button class="btn-flat">btn-flat</button>
+  <div class="dropdown">
+    <button class="dropdown-toggle">toggle dropdown</button>
+    <div class="dropdown-content">
+      <a href="#" class="dropdown-item">Link 1</a>
+      <a href="#" class="dropdown-item">Link 2</a>
+      <a href="#" class="dropdown-item">Link 3</a>
+    </div>
+  </div>
+  <button class="btn">btn</button>
+</div>
+```
+
 ## Notes
 ### Button text color
 > [issue #70](https://github.com/archco/cosmos-css/issues/70)  
