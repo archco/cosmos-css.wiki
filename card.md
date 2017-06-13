@@ -13,7 +13,7 @@
 ```html
 <div class="card">
   <div class="card-image">
-    <img src="card-image.jpg">
+    <img src="image.jpg">
     <h3 class="card-title">Title</h3>
   </div>
   <div class="card-content">
@@ -21,9 +21,10 @@
   </div>
 </div>
 ```
+
 ### Horizontal Card
 ```html
-<div class="card horizontal large">
+<div class="card-horizontal large">
   <div class="card-image">
     <img src="image.jpg">
   </div>
@@ -32,6 +33,7 @@
   </div>
 </div>
 ```
+
 ### Inline
 ```html
 <div class="card inline small">
@@ -43,6 +45,7 @@
   </div>
 </div>
 ```
+
 ### Hoverable
 ```html
 <a href="#" class="card small hoverable">
