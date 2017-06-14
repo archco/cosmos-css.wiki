@@ -34,6 +34,7 @@ toast.show();
 ```javascript
 const toastOption = {
   text: 'no text', // set default text.
+  duration: 'short', // toast duration. 'short'|'long'|integer number (ms)
   container_position: '', // nine-positions: top-left.. middle-center.. bottom-right..
   log_enable: true, // Enable console.log() when toast.show().
   close_type: 'remove', // 'hide' or 'remove'
