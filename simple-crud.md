@@ -5,40 +5,42 @@
 A module that helps you to easily work with CRUD within a single page.
 
 ## Usage
-html structure
+### HTML Structure
 ```html
 <ul class="simple-crud-list">
   <li class="simple-crud-item">
+    <!-- read view -->
     <div class="simple-crud-view-read show">
-      <!-- read view -->
-      <span>Item data</span>
-      <span class="simple-crud-actions">
+      <span class="content">Item data</span>
+      <span class="actions btn-group">
         <button class="simple-crud-update btn">Edit</button>
         <button class="simple-crud-delete btn danger">Delete</button>
       </span>
     </div>
-    <div class="simple-crud-view-update">
-      <!-- update view -->
-      <form class="form-inline" action="#" method="POST">
-        <!-- Edit form -->
-        <span class="simple-crud-actions">
-          <button class="simple-crud-cancel btn" type="button">Cancel</button>
-          <button class="btn success" type="submit">Edit</button>
-        </span>
-      </form>
-    </div>
-    <div class="simple-crud-view-delete">
-      <!-- delete view -->
-      <span class="color-danger">
-        <b>Are you sure?</b> Remove this model?
+
+    <!-- update view -->
+    <form action="#" method="POST" class="form-inline simple-crud-view-update">
+      <span class="content">
+        <input type="text" name="name" value="old value">
+        ...
       </span>
-      <span class="simple-crud-actions">
-        <form class="form-inline" action="#" method="POST">
-          <button class="btn danger" type="submit">Delete</button>
-          <button class="simple-crud-cancel btn" type="button">Cancel</button>
-        </form>
+      <span class="actions btn-group">
+        <button class="simple-crud-cancel btn">Cancel</button>
+        <button type="submit" class="btn success">Edit</button>
       </span>
-    </div>
+    </form>
+
+    <!-- delete view -->
+    <form action="#" method="POST" class="form-inline simple-crud-view-delete">
+      <span class="content">
+        <span class="color-danger"><b>Are you sure?</b> Remove this item?</span>
+      </span>
+      <span class="actions btn-group">
+        <button type="submit" class="btn danger">Delete</button>
+        <button class="simple-crud-cancel btn">Cancel</button>
+      </span>
+    </form>
   </li>
+  ...
 </ul>
 ```
