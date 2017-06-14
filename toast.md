@@ -4,11 +4,13 @@
 ## Usage
 ```javascript
 import { Toast } from 'cosmos-css';
+
 Toast.makeText('Hello World!', 3000).show();
 // --- or ---
-import Cosmos from 'cosmos-css';
-Cosmos.Toast.makeText('Hello World!', 3000).show();
+const toast = new Toast({ /* options */ });
+toast.setText('Hello World!').show();
 ```
+
 ### makeText
 static method. make Toast instance.
 - Syntax
@@ -30,7 +32,9 @@ toast.show();
 
 ### toast-option
 ```javascript
-let toastOption = {
+const toastOption = {
+  text: 'no text', // set default text.
+  container_position: '', // nine-positions: top-left.. middle-center.. bottom-right..
   log_enable: true, // Enable console.log() when toast.show().
   close_type: 'remove', // 'hide' or 'remove'
 };
