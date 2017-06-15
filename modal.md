@@ -32,5 +32,5 @@
 
 ### Simple text dialog in javascript
 ```javascript
-Cosmos.Modal.dialog('text', 'title);
+Cosmos.Modal.dialog('text', 'title');
 ```
