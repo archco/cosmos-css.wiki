@@ -3,22 +3,34 @@
 [scss/components/modal](https://github.com/archco/cosmos-css/blob/master/src/scss/components/_modal.scss)
 
 ## Usage
-### on HTML
+### HTML Structure
 ```html
-<!-- modal trigger button -->
-<button class="btn" data-toggle="modal" data-target="#modal1">Open Modal</button>
+<!-- modal trigger -->
+<button class="btn" data-trigger="modal" data-target="#modal1">Open Modal</button>
+<a href="#modal1" data-trigger="modal">Open Modal</a>
 
-<!-- modal -->
-<div class="modal" id="modal1">
+<!-- modal content -->
+<div id="modal1" class="modal">
   <div class="modal-content">
-    <h4>Modal Test</h4>
-    <p>modal contents</p>
+
+    <div class="modal-header">
+      <h3>Modal Title</h3>
+    </div>
+
+    <div class="modal-body">
+      <!-- content.. -->
+    </div>
+
+    <div class="modal-footer">
+      <button class="btn default" data-trigger="modal-close">Cancel</button>
+      <button class="btn success">OK</button>
+    </div>
+
   </div>
 </div>
 ```
-### on JS
-```javascript
-// use helper.
-modalDialog("Hello, World!");
 
+### Simple text dialog in javascript
+```javascript
+Cosmos.Modal.dialog('text', 'title);
 ```
