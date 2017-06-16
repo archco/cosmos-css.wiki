@@ -36,12 +36,12 @@
     <li class="nav-item"><a href="#" class="nav-link">right</a></li>
     <li class="nav-item">
       <div class="dropdown">
-        <button class="dropdown-toggle">dropdown</button>
-        <ul class="dropdown-content">
-          <li><a href="#">link1</a></li>
-          <li><a href="#">link2</a></li>
-          <li><a href="#">link3</a></li>
-        </ul>
+        <button class="dropdown-toggle btn">Dropdown</button>
+        <div class="dropdown-content">
+          <a href="#" class="dropdown-item">Link 1</a>
+          <a href="#" class="dropdown-item">Link 2</a>
+          <a href="#" class="dropdown-item">Link 3</a>
+        </div>
       </div>
     </li>
   </ul>
