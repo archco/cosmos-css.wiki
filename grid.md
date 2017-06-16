@@ -4,10 +4,11 @@
 ```sass
 // variables of grid.
 $grid-breakpoints: (
-  base: 768px, // default responsive breakpoint: tablet-size.
-  sm: 0,
+  base: 0, // Applies all width size.
+  sm: 576px,
   md: 768px,
   lg: 992px,
+  xl: 1200px,
 ) !default;
 $grid-columns: 12 !default;
 $grid-gutter-width: 1.5rem !default;
@@ -17,16 +18,19 @@ $grid-gutter-width: 1.5rem !default;
 ### Responsive
 ```html
 <div class="row">
-  <div class="col-3">default: size of tablet and up.</div>
+  <div class="col">default: all devices.</div>
 </div>
 <div class="row">
-  <div class="col-sm-6">small: all cases.</div>
+  <div class="col-sm">small: 576px <= screen-width < 768px</div>
 </div>
 <div class="row">
-  <div class="col-md-6">medium: 768px < screen-width < 992px</div>
+  <div class="col-md">medium: 768px <= screen-width < 992px</div>
 </div>
 <div class="row">
-  <div class="col-lg-6">large: greater than or equal to 992px</div>
+  <div class="col-lg">large: 992px <= screen-width < 1200px</div>
+</div>
+<div class="row">
+  <div class="col-xl">extra large: 1200px <= screen-width</div>
 </div>
 ```
 
