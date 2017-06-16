@@ -6,6 +6,7 @@
 - [Form](https://github.com/archco/cosmos-css/wiki/form)
 - [Grid](https://github.com/archco/cosmos-css/wiki/grid)
 - [Helper](https://github.com/archco/cosmos-css/wiki/helper)
+- [Hero Banner](https://github.com/archco/cosmos-css/wiki/hero-banner)
 - [Image](https://github.com/archco/cosmos-css/wiki/image)
 - [List](https://github.com/archco/cosmos-css/wiki/list)
 - [Loader](https://github.com/archco/cosmos-css/wiki/loader)
