@@ -6,7 +6,7 @@
 - [chip.js](#chip-js): This functional module provides convenience for adding or deleting chips in the container.
 
 ## Usage
-- Use by only tag
+- Use by only html.
 ```html
 <!-- when use chip as tag. -->
 <span class="chip">TagSample</span>
@@ -34,9 +34,10 @@
 <div id="tag-container"></div>
 ```
 ```javascript
+// javascript
 import { Chip } from 'cosmos-css';
 
-var chip = new Chip('#tag-container');
+const chip = new Chip({ container: '#tag-container' });
 chip.add('newTag');
 ```
 
@@ -44,28 +45,28 @@ chip.add('newTag');
 ### constructor
 - Syntax
 ```javascript
-var chip = new Chip(container[, option ={}]);
+var chip = new Chip(option = {});
 ```
-- Parameters
-  - container: {String} query string.
-  - option: {Object}
-  ```javascript
-  {
-    tag: 'span', // chip's tagName. span, div, a ...
-    close_button: true, // enable close button.
-    close_action: 'remove' // close action. remove | hide
-  }
-  ```
+- Param {Object} [ option = {} ]
+- option
+```javascript
+const chipOptions = {
+  container: '#chip-container',
+  tag: 'span', // chip's tagName. span, div, a ...
+  close_button: true, // enable close button.
+  close_action: 'remove', // close action. remove | hide
+};
+```
+
 ### add
 - Syntax
 ```javascript
-chip.add(text[, imgSrc = '', data = {}]);
+chip.add(text, imgSrc = '', data = {});
 ```
-- Parameters
-  - text: {String} chip's textContent.
-  - imgSrc: {String} if exist, img tag append into chip.
-  - data: {Object} dataset values.
-- Return: {void}
+- Param {String} text - chip's textContent.
+- Param {String} [imgSrc=''] - If exist, img tag append into chip.
+- Param {Object} [data={}] - dataset values.
+- Return {void}
 - Example
   ```javascript
   // if chip's tagName is 'A',
@@ -87,4 +88,4 @@ chip.add(text[, imgSrc = '', data = {}]);
 ```javascript
 chip.removeAll();
 ```
-- Return: {Number} count of removed chips.
+- Return {Number} - count of removed chips.
